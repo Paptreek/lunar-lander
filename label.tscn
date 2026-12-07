@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://byc4fb4u78jwg" path="res://label.gd" id="1_y38sv"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y38sv"]
+
 [node name="Label" type="Label" unique_id=1611136865]
 offset_left = 368.0
 offset_top = 256.0
@@ -13,3 +15,6 @@ horizontal_alignment = 1
 vertical_alignment = 1
 resize_font_to_fit = true
 script = ExtResource("1_y38sv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=599747108]
+shape = SubResource("RectangleShape2D_y38sv")
