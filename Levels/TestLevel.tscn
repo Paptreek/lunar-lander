@@ -2,16 +2,16 @@
 
 [node name="TestLevel" type="Node2D" unique_id=161403057]
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=812703898]
-position = Vector2(-21, -72)
-polygon = PackedVector2Array(2, 320, 71, 591, 211, 592, 281, 504, 354, 502, 401, 551, 461, 573, 563, 570, 631, 423, 746, 422, 835, 557, 954, 514, 1151, 4, 1152, 647, -5, 652)
-
-[node name="Polygon2D" type="Polygon2D" parent="CollisionPolygon2D" unique_id=862440110]
-position = Vector2(-2, 0)
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=862440110]
+position = Vector2(-23, -72)
 color = Color(0, 0, 0, 1)
 polygon = PackedVector2Array(0, 3, 72, 593, 209, 593, 282, 504, 357, 503, 402, 552, 463, 572, 503, 570, 563, 570, 591, 513, 631, 423, 746, 421, 837, 560, 957, 513, 1150, 3, 1153, 647, 366.45663, 649.72394, -2, 651)
 
-[node name="Line2D" type="Line2D" parent="CollisionPolygon2D" unique_id=1750930675]
-position = Vector2(-1, 4)
+[node name="Line2D" type="Line2D" parent="Polygon2D" unique_id=1750930675]
+position = Vector2(1, 4)
 points = PackedVector2Array(5, -5, 69, 592, 204, 593, 280, 502, 357, 498, 401, 548, 482, 577, 567, 565, 629, 424, 744, 420, 832, 553, 953, 512, 1150, 5)
 width = 2.0
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Polygon2D" unique_id=812703898]
+position = Vector2(2, 0)
+polygon = PackedVector2Array(0, 6, 71, 591, 211, 592, 281, 504, 354, 502, 401, 551, 461, 573, 563, 570, 631, 423, 746, 422, 835, 557, 954, 514, 1151, 4, 1152, 647, -5, 652)
