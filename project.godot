@@ -23,6 +23,13 @@ window/stretch/aspect="expand"
 
 project/assembly_name="lunar-lander"
 
+[file_customization]
+
+folder_colors={
+"res://Levels/": "orange",
+"res://Systems/": "blue"
+}
+
 [gui]
 
 common/auto_focus_strategy=1
