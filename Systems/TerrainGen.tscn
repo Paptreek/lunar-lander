@@ -1,8 +1,0 @@
-[gd_scene format=3 uid="uid://crhhqs807k8h8"]
-
-[node name="TerrainGen" type="Node" unique_id=1029308615]
-
-[node name="Line2D" type="Line2D" parent="." unique_id=1959014763]
-position = Vector2(-46, 34)
-points = PackedVector2Array(209, 265, 233, 142, 292, 100, 472, 85, 599, -13, 820, -19, 849, 243, 915, 274, 941, 348, 909, 415, 866, 529, 657, 606, 616, 830, 407, 689, 348, 586, 275, 539, 231, 489, 221, 449, 207, 424, 183, 406, 144, 349, 55, 272)
-closed = true

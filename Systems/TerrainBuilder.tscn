@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://cvn1o0yufspdx"]
+
+[ext_resource type="Script" uid="uid://dcyjehl2lpd8t" path="res://Systems/LevelBuilder.cs" id="2_kbhga"]
+
+[node name="LevelBuilder" type="Line2D" unique_id=2135614915 node_paths=PackedStringArray("_fillNode", "_collisionBodyNode", "_collisionShapeBody")]
+texture_repeat = 2
+points = PackedVector2Array(-24, 18, 12, 18, 13, 61, 47, 76, 82, 95, 93, 55, 132, 61, 119, 24, 76, 13, 76, -1, 31, -14, -15, -13)
+closed = true
+width = 2.0
+texture_mode = 1
+script = ExtResource("2_kbhga")
+_fillNode = NodePath("Polygon2D")
+_collisionBodyNode = NodePath("StaticBody2D")
+_collisionShapeBody = NodePath("StaticBody2D/CollisionPolygon2D")
+_closedTerrain = true
+_edgeColor = Color(1, 1, 1, 1)
+_bodyColor = Color(0, 0, 0, 1)
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1376713952]
+texture_repeat = 2
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-24, 18, 12, 18, 13, 61, 47, 76, 82, 95, 93, 55, 132, 61, 119, 24, 76, 13, 76, -1, 31, -14, -15, -13)
+uv = PackedVector2Array(135, 17, -134, 109, -274, 169, -422, 46, -248, -13, -37, -10, 179, -22, 271, -3, 343, 95, 333, 115, 150, 113, 119, 149, 90, 128, 13, 107)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=374176402]
+position = Vector2(-17, 3)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=404139633]
+visible = false
+position = Vector2(17, -3)
+polygon = PackedVector2Array(-24, 18, 12, 18, 13, 61, 47, 76, 82, 95, 93, 55, 132, 61, 119, 24, 76, 13, 76, -1, 31, -14, -15, -13)
+script = ExtResource("2_kbhga")

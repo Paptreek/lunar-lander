@@ -27,6 +27,7 @@ project/assembly_name="lunar-lander"
 
 folder_colors={
 "res://Levels/": "orange",
+"res://Scripts/": "red",
 "res://Systems/": "blue"
 }
 
