@@ -1,13 +1,9 @@
 using Godot;
-using System;
-using System.Linq;
 
 [Tool]
 public partial class LevelBuilder : Line2D
 {
-	[ExportToolButton("Generate Terrain")]
-	private Callable GenerateTerrainButton => Callable.From(GenerateTerrain);
-	[ExportToolButton("Clear Points")]
+	[ExportToolButton("Clear Points (WARNING THIS CANNOT BE UNDONE)")]
 	private Callable ClearPointsButton => Callable.From(ClearPoints);
 
 	[ExportCategory("Critical Nodes")]
@@ -40,7 +36,6 @@ public partial class LevelBuilder : Line2D
 	}
 	
 	// Called when the node enters the scene tree for the first time.
-	// Because [Tool] is added at the top of the class file _Ready is called every frame.
 	public override void _Ready()
 	{
 		PrepareBody();
@@ -99,6 +94,7 @@ public partial class LevelBuilder : Line2D
 	}
 
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
+	// Because [Tool] is added at the top of the class file _Process is called every frame.
 	public override void _Process(double delta)
 	{
 		if (!Engine.IsEditorHint())

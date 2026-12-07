@@ -1,17 +1,10 @@
 [gd_scene format=3 uid="uid://dplhm6pic487d"]
 
+[ext_resource type="PackedScene" uid="uid://cvn1o0yufspdx" path="res://Systems/LevelBuilder.tscn" id="1_uib4f"]
+
 [node name="TestLevel" type="Node2D" unique_id=161403057]
 
-[node name="Polygon2D" type="Polygon2D" parent="." unique_id=862440110]
-position = Vector2(-23, -72)
-color = Color(0, 0, 0, 1)
-polygon = PackedVector2Array(0, 3, 72, 593, 209, 593, 282, 504, 357, 503, 402, 552, 463, 572, 503, 570, 563, 570, 591, 513, 631, 423, 746, 421, 837, 560, 957, 513, 1150, 3, 1153, 647, 366.45663, 649.72394, -2, 651)
-
-[node name="Line2D" type="Line2D" parent="Polygon2D" unique_id=1750930675]
-position = Vector2(1, 4)
-points = PackedVector2Array(5, -5, 69, 592, 204, 593, 280, 502, 357, 498, 401, 548, 482, 577, 567, 565, 629, 424, 744, 420, 832, 553, 953, 512, 1150, 5)
-width = 2.0
-
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Polygon2D" unique_id=812703898]
-position = Vector2(2, 0)
-polygon = PackedVector2Array(0, 6, 71, 591, 211, 592, 281, 504, 354, 502, 401, 551, 461, 573, 563, 570, 631, 423, 746, 422, 835, 557, 954, 514, 1151, 4, 1152, 647, -5, 652)
+[node name="LevelBuilder" parent="." unique_id=2135614915 instance=ExtResource("1_uib4f")]
+position = Vector2(3, -656)
+points = PackedVector2Array(-1, 649, 2383, 661, 2389, -387, 2112, 355, 1781, 455, 1781, 361, 1493, 358, 1484, 458, 1256, 293, 1239, 47, 825, 53, 430, 409, 390, 401, 392, 377, 201, 377, 203, 413, 163, 418, -2, -403)
+_visibleCollision = true
