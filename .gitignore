@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# C# / .NET build folders
+.mono/
+bin/
+obj/
+*.csproj.user
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vs/

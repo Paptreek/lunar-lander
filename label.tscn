@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cj8eex1cf04th"]
+
+[node name="Label" type="Label" unique_id=1611136865]
+offset_left = 368.0
+offset_top = 256.0
+offset_right = 818.0
+offset_bottom = 364.0
+text = "Hello, Byte Club
+Welcome to Lunar Lander"
+horizontal_alignment = 1
+vertical_alignment = 1
+resize_font_to_fit = true
