@@ -1,5 +1,6 @@
 extends RigidBody2D
 
+@export var thrust := 150.0
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -7,9 +8,12 @@ func _ready() -> void:
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _physics_process(delta):
+func _physics_process(_delta):
 	if Input.is_action_pressed("move_up"):
-		#print("Up input has been detected.")
-		apply_force(Vector2(0, -1), Vector2(10000, 0))
+		var direction = self.rotation
+		apply_central_force(Vector2.UP.rotated(direction) * thrust)
 		
-	
+	if Input.is_action_pressed("rotate_left"):
+		apply_torque(-6000)
+	if Input.is_action_pressed("rotate_right"):
+		apply_torque(6000)
