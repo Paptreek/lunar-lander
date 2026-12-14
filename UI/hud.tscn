@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://bqmq1w3f6rrxr"]
+
+[node name="HUD" type="CanvasLayer" unique_id=235206588]
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1898692309]
+offset_left = 63.0
+offset_top = 26.0
+offset_right = 239.0
+offset_bottom = 71.0
+theme_override_font_sizes/font_size = 18
+text = "SCORE"
+vertical_alignment = 1
+
+[node name="ScoreNumLabel" type="Label" parent="ScoreLabel" unique_id=1836149586]
+layout_mode = 0
+offset_left = 88.0
+offset_right = 264.0
+offset_bottom = 45.0
+theme_override_font_sizes/font_size = 18
+text = "0000"
+vertical_alignment = 1
+
+[node name="TimeLabel" type="Label" parent="." unique_id=844684382]
+offset_left = 63.0
+offset_top = 58.0
+offset_right = 239.0
+offset_bottom = 103.0
+theme_override_font_sizes/font_size = 18
+text = "TIME"
+vertical_alignment = 1
+
+[node name="TimeNumLabel" type="Label" parent="TimeLabel" unique_id=1533422561]
+layout_mode = 0
+offset_left = 88.0
+offset_right = 264.0
+offset_bottom = 45.0
+theme_override_font_sizes/font_size = 18
+text = "00:00"
+vertical_alignment = 1
+
+[node name="FuelLabel" type="Label" parent="." unique_id=537249593]
+offset_left = 63.0
+offset_top = 90.0
+offset_right = 239.0
+offset_bottom = 135.0
+theme_override_font_sizes/font_size = 18
+text = "FUEL"
+vertical_alignment = 1
+
+[node name="FuelNumLabel" type="Label" parent="FuelLabel" unique_id=2075499149]
+layout_mode = 0
+offset_left = 88.0
+offset_right = 264.0
+offset_bottom = 45.0
+theme_override_font_sizes/font_size = 18
+text = "0000"
+vertical_alignment = 1
+
+[node name="AltitudeLabel" type="Label" parent="." unique_id=24060487]
+offset_left = 802.0
+offset_top = 26.0
+offset_right = 978.0
+offset_bottom = 71.0
+theme_override_font_sizes/font_size = 18
+text = "ALTITUDE"
+vertical_alignment = 1
+
+[node name="AltitudeNumLabel" type="Label" parent="AltitudeLabel" unique_id=919967404]
+layout_mode = 0
+offset_left = 256.0
+offset_right = 432.0
+offset_bottom = 45.0
+theme_override_font_sizes/font_size = 18
+text = "000"
+vertical_alignment = 1
+
+[node name="HorizontalSpeedLabel" type="Label" parent="." unique_id=308371212]
+offset_left = 802.0
+offset_top = 58.0
+offset_right = 1035.0
+offset_bottom = 103.0
+theme_override_font_sizes/font_size = 18
+text = "HORIZONTAL SPEED"
+vertical_alignment = 1
+
+[node name="HorizontalSpeedNumLabel" type="Label" parent="HorizontalSpeedLabel" unique_id=1853750570]
+layout_mode = 0
+offset_left = 256.0
+offset_right = 432.0
+offset_bottom = 45.0
+theme_override_font_sizes/font_size = 18
+text = "000"
+vertical_alignment = 1
+
+[node name="VerticalSpeedLabel" type="Label" parent="." unique_id=1748824858]
+offset_left = 802.0
+offset_top = 90.0
+offset_right = 990.0
+offset_bottom = 135.0
+theme_override_font_sizes/font_size = 18
+text = "VERTICAL SPEED"
+vertical_alignment = 1
+
+[node name="VeritcalSpeedNumLabel" type="Label" parent="VerticalSpeedLabel" unique_id=1493148221]
+layout_mode = 0
+offset_left = 256.0
+offset_right = 432.0
+offset_bottom = 45.0
+theme_override_font_sizes/font_size = 18
+text = "000"
+vertical_alignment = 1
