@@ -4,14 +4,17 @@
 [ext_resource type="Script" uid="uid://jutwdfj6yesm" path="res://player.gd" id="1_onrkg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4flbx"]
-size = Vector2(130, 130)
+size = Vector2(32, 32)
 
 [node name="Player" type="RigidBody2D" unique_id=788075370]
 gravity_scale = 0.1
 script = ExtResource("1_onrkg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1124150284]
+position = Vector2(18, 17)
 shape = SubResource("RectangleShape2D_4flbx")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1106208707]
+position = Vector2(18.000008, 17.000008)
+scale = Vector2(0.2421875, 0.2421875)
 texture = ExtResource("1_4flbx")

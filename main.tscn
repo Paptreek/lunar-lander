@@ -6,7 +6,9 @@
 [node name="Main" type="Node" unique_id=189021027]
 
 [node name="Floor" parent="." unique_id=1647609811 instance=ExtResource("2_0xm2m")]
-position = Vector2(-4, 639)
+position = Vector2(12, 1080)
+scale = Vector2(1.665, 1.665)
 
 [node name="Player" parent="." unique_id=788075370 instance=ExtResource("1_ig7tw")]
-position = Vector2(539, 288)
+position = Vector2(83, 84)
+gravity_scale = 0.01

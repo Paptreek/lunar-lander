@@ -1,10 +1,10 @@
 extends RigidBody2D
 
-@export var thrust := 150.0
-
+@export var thrust := 15.0
+@export var turn_speed := 5500.0
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	apply_central_impulse(Vector2.RIGHT * 100)
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -14,6 +14,6 @@ func _physics_process(_delta):
 		apply_central_force(Vector2.UP.rotated(direction) * thrust)
 		
 	if Input.is_action_pressed("rotate_left"):
-		apply_torque(-6000)
+		apply_torque(-turn_speed)
 	if Input.is_action_pressed("rotate_right"):
-		apply_torque(6000)
+		apply_torque(turn_speed)
