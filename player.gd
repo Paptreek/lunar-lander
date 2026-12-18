@@ -4,7 +4,7 @@ extends RigidBody2D
 @export var turn_speed := 5500.0
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	apply_central_impulse(Vector2.RIGHT * 100)
+	apply_central_impulse(Vector2.RIGHT * 75)
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
